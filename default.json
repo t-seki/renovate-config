@@ -8,7 +8,9 @@
   "semanticCommits": "enabled",
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["before 9am on monday"]
+    "schedule": ["before 9am on monday"],
+    "automerge": true,
+    "platformAutomerge": true
   },
   "packageRules": [
     {
