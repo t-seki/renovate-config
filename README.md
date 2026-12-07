@@ -21,6 +21,7 @@ t-seki の各リポジトリで共有する Renovate の共通プリセット。
 - ベースは `config:best-practices` (GitHub Actions / Docker の digest pin を含む)
 - minor/patch: 1 つのグループにまとめ、CI 通過後に自動マージ
 - pin/digest: CI 通過後に自動マージ
+- lockFileMaintenance (lockfile の定期更新): CI 通過後に自動マージ
 - major: 自動マージせず手動レビュー
 - 週次(月曜 9時前, Asia/Tokyo)にまとめて実行
 - PR には `dependencies` ラベルを付ける
